@@ -12,3 +12,4 @@ wheels/
 .venv
 .idea
 __pycache__
+out/models/*
